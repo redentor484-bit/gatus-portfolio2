@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Redentor Gatus Jr | Gaming SMM</title>
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Particles -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<style>
+body {margin:0;font-family:Arial;background:#020617;color:#fff;}
+#particles-js {position:fixed;width:100%;height:100%;z-index:-1;}
+header {text-align:center;padding:80px 20px;}
+.logo {width:120px;}
+.profile {width:120px;height:120px;border-radius:50%;border:3px solid #00f7ff;}
+h1 {color:#00f7ff;text-shadow:0 0 15px #00f7ff;}
+button {background:#00f7ff;border:none;padding:15px 30px;font-size:18px;border-radius:10px;cursor:pointer;margin-top:20px;transition:0.3s;}
+button:hover {background:#0ea5e9;transform:scale(1.1);box-shadow:0 0 20px #00f7ff;}
+
+.card {
+  background:#0f172a;
+  padding:20px;
+  border-radius:15px;
+  margin:15px 0;
+  transition:0.3s;
+}
+
+.card:hover {
+  box-shadow:0 0 25px #00f7ff;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+section {padding:50px 20px;max-width:1000px;margin:auto;}
+.card {background:#0f172a;padding:20px;border-radius:15px;margin:15px 0;}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;}
+input,textarea {width:100%;padding:10px;margin-top:10px;border-radius:8px;border:none;}
+footer {text-align:center;padding:20px;}
+</style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header data-aos="fade-down">
+  <img src="logo.png" class="logo"><br>
+  <img src="profile.jpg" class="profile">
+  <h1>Redentor Gatus Jr</h1>
+  <p>Gaming Social Media Manager 🎮</p>
+  <button onclick="playSound(); window.open('https://facebook.com/gatus12344','_blank')"> Hire Me</button>
+</header>
+
+<section data-aos="fade-up">
+  <h2>Client Proof / Results</h2>
+  <canvas id="analyticsChart"></canvas>
+</section>
+
+
+<section data-aos="fade-up">
+  <h2>About Me</h2>
+  <div class="card">I help  pages, brands and people togrow using viral content and strong engagement strategies.</div>
+</section>
+
+
+<section data-aos="fade-up">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">Gaming Content Creation</div>
+    <div class="card">Video Editing</div>
+   <div class="card">Graphics Design</div>
+    <div class="card">Content Planning</div>
+    <div class="card">Community Management</div>
+  </div>
+</section>
+<section data-aos="fade-up">
+  <h2>Sample Works</h2>
+  <div class="grid">
+    <div class="card">
+ <p>Logo</p>
+      <img src="sample1.png" style="width:100%; border-radius:10px;">
+  <img src="sample11.png" style="width:100%; border-radius:10px;">
+  <img src="sample111.png" style="width:100%; border-radius:10px;">
+  <img src="sample1111.png" style="width:100%; border-radius:10px;">
+
+     
+    </div>
+    <div class="card">
+ <p>Facebook Pages</p>
+      <img src="sample2.png" style="width:100%; border-radius:10px;">
+ <img src="sample22.png" style="width:100%; border-radius:10px;">
+ <img src="sample222.png" style="width:100%; border-radius:10px;">
+ <img src="sample2222.png" style="width:100%; border-radius:10px;">
+
+     
+    </div>
+    <div class="card">
+ <p>Poster Design</p>
+      <img src="sample3.png" style="width:100%; border-radius:10px;">
+      <img src="sample33.png" style="width:100%; border-radius:10px;">
+ <img src="sample333.jpg" style="width:100%; border-radius:10px;">
+ <img src="sample3333.jpg" style="width:100%; border-radius:10px;">
+     
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Client Testimonials</h2>
+  <div class="grid">
+    <div class="card">“Grabe yung gawa niya! Highly recommended 🔥”</div>
+    <div class="card">“Professional at mabilis kausap. Solid results!”</div>
+    <div class="card">“Tumaas engagement namin dahil sa kanya 💯”</div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Redentor Gatus Jr
+</footer>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+<script>
+AOS.init();
+
+particlesJS("particles-js", {
+  particles: { number: { value: 80 }, size: { value: 3 }, move: { speed: 2 }, line_linked: { enable: true } }
+});
+
+function playSound(){ document.getElementById('clickSound').play(); }
+
+// Analytics Graph
+const ctx = document.getElementById('analyticsChart');
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['Month 1','Month 2','Month 3','Month 8'],
+    datasets: [{
+      label: 'Followers Growth',
+      data: [100, 5000, 20000, 200000]
+    }]
+  }
+});
+</script>
+
+</body>
+</html>
